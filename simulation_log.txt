@@ -1,0 +1,193 @@
+
+====== QUEUING SYSTEM SIMULATION LOG ======
+
+-- Clock:    1 --
+-- Clock:    2 --
+  Customer 1 arrived & assigned to Server 1
+-- Clock:    3 --
+-- Clock:    4 --
+  Customer 2 arrived & assigned to Server 2
+-- Clock:    5 --
+-- Clock:    6 --
+  Server 1 -> Customer 1 departed | Arrival: 2 | Wait: 0 | Service: 4
+-- Clock:    7 --
+-- Clock:    8 --
+  Server 2 -> Customer 2 departed | Arrival: 4 | Wait: 0 | Service: 4
+  Customer 3 arrived & assigned to Server 1
+-- Clock:    9 --
+-- Clock:   10 --
+-- Clock:   11 --
+  Server 1 -> Customer 3 departed | Arrival: 8 | Wait: 0 | Service: 3
+-- Clock:   12 --
+-- Clock:   13 --
+-- Clock:   14 --
+  Customer 4 arrived & assigned to Server 1
+-- Clock:   15 --
+  Customer 5 arrived & assigned to Server 2
+-- Clock:   16 --
+-- Clock:   17 --
+  Server 1 -> Customer 4 departed | Arrival: 14 | Wait: 0 | Service: 3
+  Customer 6 arrived & assigned to Server 1
+-- Clock:   18 --
+  Server 2 -> Customer 5 departed | Arrival: 15 | Wait: 0 | Service: 3
+-- Clock:   19 --
+-- Clock:   20 --
+-- Clock:   21 --
+  Server 1 -> Customer 6 departed | Arrival: 17 | Wait: 0 | Service: 4
+-- Clock:   22 --
+-- Clock:   23 --
+  Customer 7 arrived & assigned to Server 1
+-- Clock:   24 --
+  Customer 8 arrived & assigned to Server 2
+-- Clock:   25 --
+  Customer 9 arrived & assigned to Server 3
+-- Clock:   26 --
+  Customer 10 arrived & joined queue (queue size: 1)
+-- Clock:   27 --
+  Server 1 -> Customer 7 departed | Arrival: 23 | Wait: 0 | Service: 4
+  Server 2 -> Customer 8 departed | Arrival: 24 | Wait: 0 | Service: 3
+  Customer 10 moved from queue to Server 1 (waited 1 ticks)
+-- Clock:   28 --
+-- Clock:   29 --
+  Server 3 -> Customer 9 departed | Arrival: 25 | Wait: 0 | Service: 4
+  Customer 11 arrived & assigned to Server 2
+-- Clock:   30 --
+-- Clock:   31 --
+  Server 1 -> Customer 10 departed | Arrival: 26 | Wait: 1 | Service: 4
+  Customer 12 arrived & assigned to Server 1
+-- Clock:   32 --
+  Customer 13 arrived & assigned to Server 3
+-- Clock:   33 --
+  Server 2 -> Customer 11 departed | Arrival: 29 | Wait: 0 | Service: 4
+  Customer 14 arrived & assigned to Server 2
+-- Clock:   34 --
+  Server 1 -> Customer 12 departed | Arrival: 31 | Wait: 0 | Service: 3
+  Customer 15 arrived & assigned to Server 1
+-- Clock:   35 --
+  Server 3 -> Customer 13 departed | Arrival: 32 | Wait: 0 | Service: 3
+-- Clock:   36 --
+-- Clock:   37 --
+  Server 1 -> Customer 15 departed | Arrival: 34 | Wait: 0 | Service: 3
+  Server 2 -> Customer 14 departed | Arrival: 33 | Wait: 0 | Service: 4
+  Customer 16 arrived & assigned to Server 1
+-- Clock:   38 --
+-- Clock:   39 --
+-- Clock:   40 --
+  Customer 17 arrived & assigned to Server 2
+-- Clock:   41 --
+  Server 1 -> Customer 16 departed | Arrival: 37 | Wait: 0 | Service: 4
+-- Clock:   42 --
+-- Clock:   43 --
+  Server 2 -> Customer 17 departed | Arrival: 40 | Wait: 0 | Service: 3
+  Customer 18 arrived & assigned to Server 1
+-- Clock:   44 --
+  Customer 19 arrived & assigned to Server 2
+-- Clock:   45 --
+  Customer 20 arrived & assigned to Server 3
+-- Clock:   46 --
+-- Clock:   47 --
+  Server 1 -> Customer 18 departed | Arrival: 43 | Wait: 0 | Service: 4
+-- Clock:   48 --
+  Server 2 -> Customer 19 departed | Arrival: 44 | Wait: 0 | Service: 4
+-- Clock:   49 --
+  Server 3 -> Customer 20 departed | Arrival: 45 | Wait: 0 | Service: 4
+-- Clock:   50 --
+-- Clock:   51 --
+-- Clock:   52 --
+  Customer 21 arrived & assigned to Server 1
+-- Clock:   53 --
+  Customer 22 arrived & assigned to Server 2
+-- Clock:   54 --
+-- Clock:   55 --
+-- Clock:   56 --
+  Server 1 -> Customer 21 departed | Arrival: 52 | Wait: 0 | Service: 4
+-- Clock:   57 --
+  Server 2 -> Customer 22 departed | Arrival: 53 | Wait: 0 | Service: 4
+-- Clock:   58 --
+-- Clock:   59 --
+-- Clock:   60 --
+-- Clock:   61 --
+  Customer 23 arrived & assigned to Server 1
+-- Clock:   62 --
+-- Clock:   63 --
+-- Clock:   64 --
+-- Clock:   65 --
+  Server 1 -> Customer 23 departed | Arrival: 61 | Wait: 0 | Service: 4
+  Customer 24 arrived & assigned to Server 1
+-- Clock:   66 --
+-- Clock:   67 --
+-- Clock:   68 --
+  Customer 25 arrived & assigned to Server 2
+-- Clock:   69 --
+  Server 1 -> Customer 24 departed | Arrival: 65 | Wait: 0 | Service: 4
+-- Clock:   70 --
+-- Clock:   71 --
+-- Clock:   72 --
+  Server 2 -> Customer 25 departed | Arrival: 68 | Wait: 0 | Service: 4
+-- Clock:   73 --
+  Customer 26 arrived & assigned to Server 1
+-- Clock:   74 --
+-- Clock:   75 --
+-- Clock:   76 --
+  Server 1 -> Customer 26 departed | Arrival: 73 | Wait: 0 | Service: 3
+-- Clock:   77 --
+  Customer 27 arrived & assigned to Server 1
+-- Clock:   78 --
+  Customer 28 arrived & assigned to Server 2
+-- Clock:   79 --
+-- Clock:   80 --
+  Server 1 -> Customer 27 departed | Arrival: 77 | Wait: 0 | Service: 3
+-- Clock:   81 --
+-- Clock:   82 --
+  Server 2 -> Customer 28 departed | Arrival: 78 | Wait: 0 | Service: 4
+  Customer 29 arrived & assigned to Server 1
+-- Clock:   83 --
+-- Clock:   84 --
+-- Clock:   85 --
+-- Clock:   86 --
+  Server 1 -> Customer 29 departed | Arrival: 82 | Wait: 0 | Service: 4
+-- Clock:   87 --
+-- Clock:   88 --
+  Customer 30 arrived & assigned to Server 1
+-- Clock:   89 --
+-- Clock:   90 --
+-- Clock:   91 --
+-- Clock:   92 --
+  Server 1 -> Customer 30 departed | Arrival: 88 | Wait: 0 | Service: 4
+  Customer 31 arrived & assigned to Server 1
+-- Clock:   93 --
+  Customer 32 arrived & assigned to Server 2
+-- Clock:   94 --
+  Customer 33 arrived & assigned to Server 3
+-- Clock:   95 --
+  Customer 34 arrived & joined queue (queue size: 1)
+-- Clock:   96 --
+  Server 1 -> Customer 31 departed | Arrival: 92 | Wait: 0 | Service: 4
+  Server 2 -> Customer 32 departed | Arrival: 93 | Wait: 0 | Service: 3
+  Customer 34 moved from queue to Server 1 (waited 1 ticks)
+-- Clock:   97 --
+-- Clock:   98 --
+  Server 3 -> Customer 33 departed | Arrival: 94 | Wait: 0 | Service: 4
+-- Clock:   99 --
+  Server 1 -> Customer 34 departed | Arrival: 95 | Wait: 1 | Service: 3
+-- Clock:  100 --
+
+[Simulation ended — 0 customer(s) still in queue]
+
+╔══════════════════════════════════════════╗
+║        SIMULATION SUMMARY REPORT         ║
+╚══════════════════════════════════════════╝
+  Number of servers       : 3
+  Simulated minutes       : 100
+  Arrival probability     : 30%
+  Service time range      : [3, 4]
+
+  Total customers arrived : 34
+  Customers served        : 34
+  Customers still waiting : 0
+
+  Avg waiting time        : 0.06 ticks
+  Avg service time        : 3.65 ticks
+  Avg queue length        : 0.02 customers
+  Max queue length        : 1
+
